@@ -1,0 +1,67 @@
+{
+  "title": "Sam Ludovici",
+  "name": "Hi, I'm Sam",
+  "role": "Software and AI engineer",
+  "headline": "Sam Ludovici",
+  "intro": "I'm an MSc Artificial Intelligence student at the University of Surrey with a First Class BSc in Software Engineering. I'm a software engineer with a passion for artificial intelligence, utilising it and further developing training models.",
+  "photo": "images/photo.jpg",
+  "available": "Open to graduate roles from summer 2027.",
+  "contactForm": "https://formspree.io/f/xvkrbqkg",
+  "github": "https://github.com/Setudo",
+  "linkedin": "https://www.linkedin.com/in/sam-ludovici-80344a298/",
+  "skills": {
+    "Languages": [
+      "Python (main)",
+      "Java",
+      "JavaScript"
+    ],
+    "AI and ML": [
+      "PyTorch",
+      "NumPy",
+      "LLM agents and tool calling",
+      "Local models (Ollama)",
+      "Retrieval (keyword plus embeddings)",
+      "Speech to text and text to speech"
+    ],
+    "Backend and data": [
+      "FastAPI",
+      "REST and WebSockets",
+      "SQLite",
+      "MongoDB",
+      "Firebase"
+    ],
+    "Tools": [
+      "Git and GitHub",
+      "Google Cloud",
+      "Jupyter"
+    ]
+  },
+  "education": [
+    {
+      "what": "MSc Artificial Intelligence",
+      "where": "University of Surrey",
+      "when": "2026 to 2027",
+      "note": "Expected 2027. Modules include Fundamentals of Machine Learning and Applied Machine Learning."
+    },
+    {
+      "what": "BSc Software Engineering",
+      "where": "Bournemouth University",
+      "when": "2023 to 2026",
+      "note": "First Class Honours."
+    }
+  ],
+  "awards": [
+    {
+      "what": "First Class Honours",
+      "where": "BSc Software Engineering, Bournemouth University, 2026"
+    }
+  ],
+  "work": [
+    {
+      "what": "Duty Manager",
+      "where": "Dylan's Bar, Bournemouth University",
+      "when": "2024 to 2026",
+      "note": "Ran shifts across the bar, café, shop and kitchen. Promoted from bar staff within a year."
+    }
+  ]
+}

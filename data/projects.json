@@ -1,0 +1,50 @@
+[
+  {
+    "title": "HUB",
+    "date": "2026 to now",
+    "summary": "A local-first AI assistant for my PC. It runs open models through Ollama by default and can switch to cloud models, with a clear indicator whenever data leaves the machine. Voice in and out runs locally (Whisper, Piper and a wake word). It has an agent loop with tool calling, plugins for Gmail, GitHub, web search, weather and WhatsApp, and memory stored as an Obsidian-style Markdown vault with hybrid keyword and embedding search. Built security first: it only listens on the local machine, keys stay in the OS keychain, and anything risky needs approval. Covered by 41 automated checks.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "LLM agents",
+      "Tool calling",
+      "Local LLMs",
+      "Speech",
+      "JavaScript"
+    ],
+    "links": [],
+    "image": "images/projects/hub.jpg",
+    "imageAlt": "Screenshot of HUB showing the chat panel, the voice ring and integration tiles"
+  },
+  {
+    "title": "ParkingFinder",
+    "date": "In progress",
+    "summary": "Give it a location in Surrey and it returns the five best places to park for free and legally. Built as a local Python MCP server that Claude Desktop calls, using Surrey County Council parking restriction data.",
+    "skills": [
+      "Python",
+      "MCP",
+      "LLM integration"
+    ],
+    "links": [],
+    "image": "images/projects/parkingfinder.svg",
+    "imageAlt": "Illustration of a street map with free parking spots marked around a location pin"
+  },
+  {
+    "title": "GitInsight",
+    "date": "2026",
+    "summary": "My final year project. It downloads a public GitHub repository and uses locally run AI models to explain the codebase, describe how to use it and generate test sets for it. Running the models locally keeps code private and avoids API costs, and the project measured the speed and quality trade-offs of inference on a laptop.",
+    "skills": [
+      "Python",
+      "Local LLMs",
+      "Test generation"
+    ],
+    "links": [
+      {
+        "label": "Code on GitHub",
+        "url": "https://github.com/Setudo/GitInsight"
+      }
+    ],
+    "image": "images/projects/gitinsight.svg",
+    "imageAlt": "Illustration of GitInsight showing a repository file tree, an explanation panel and generated tests"
+  }
+]

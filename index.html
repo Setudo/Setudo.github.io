@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sam Ludovici</title>
+<meta name="claude:search" content="Personal portfolio website of a software and AI engineer: projects you can filter by skill, skills, education, awards and contact links. Includes a contact form. Clean Swiss grid layout in black, white and muted red with a light and dark mode switch.">
+<meta name="description" content="Sam Ludovici: software and AI engineer. MSc Artificial Intelligence (Surrey), First Class BSc Software Engineering (Bournemouth). Projects, skills and education.">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400;100,600;112,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top w">
+  <a class="me" href="#">Sam Ludovici</a>
+  <nav aria-label="Sections">
+    <a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" class="sw" role="switch" aria-checked="false" aria-label="Dark mode">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><g stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+    <span class="knob"></span>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+  </button>
+</header>
+
+<main>
+  <section class="hero w">
+    <h1 id="name"></h1>
+    <div class="intro">
+      <div class="side"><p class="role" id="role">Software and AI engineer</p><div class="photo" id="photo"><span>SL</span></div></div>
+      <div>
+        <p class="head" id="headline"></p>
+        <p class="lead" id="intro"></p>
+        <div class="cta" id="cta"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="w work" id="work">
+    <div class="row">
+      <div><h2>Projects</h2><p class="hint">Pick a skill to see where I've used it.</p></div>
+      <div class="chips" id="chips" role="group" aria-label="Filter projects by skill"></div>
+    </div>
+    <div id="projects"><p class="hint">Loading projects…</p></div>
+  </section>
+
+  <section class="row w" id="skills">
+    <h2>Skills</h2>
+    <div class="grid" id="skillgrid"></div>
+  </section>
+
+  <section class="row w" id="education">
+    <h2>Education and awards</h2>
+    <div><div id="edu"></div><div id="awards" class="awards"></div></div>
+  </section>
+
+  <section class="row w" id="experience">
+    <h2>Experience</h2>
+    <div id="jobs"></div>
+  </section>
+</main>
+
+<section class="foot" id="contact">
+  <div class="w row">
+    <div><p class="big">Get in touch</p><p id="avail"></p><div class="cta" id="cta2"></div></div>
+    <form id="form" novalidate>
+      <label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required>
+      <label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required>
+      <label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" required></textarea>
+      <button type="submit" id="f-send">Send message</button>
+      <p id="f-status" role="status"></p>
+    </form>
+  </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
